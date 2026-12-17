@@ -3,6 +3,7 @@
 [![Lean 4](https://img.shields.io/badge/Lean-v4.36.0-blue.svg)](https://lean-lang.org/)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Init--only-brightgreen.svg)](Question33.lean)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![unsolved-science PR #4989](https://img.shields.io/badge/unsolved--science-PR%20%234989-purple.svg)](https://github.com/Okidoki9903/unsolved-science/pull/4989)
 
 This repository contains a mathematical resolution and standalone pure Lean 4 (`v4.36.0`, `Init`-only) formalization of **Question 33** (`\label{q:split}`) from I. Kaygorodov, C. Martín González, and A. Viruel, *Evolution algebras: a survey of results and a list of open problems* (`arXiv:2610.22248`, October 2026; catalog ID `FORM-20857`):
 
