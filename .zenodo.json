@@ -1,0 +1,28 @@
+{
+  "title": "Formal Resolution of Question 33 (arXiv:2610.22248): Extensions and Splittings in the Elduque–Labra Sequence for Perfect Evolution Algebras",
+  "description": "<p>This work resolves Question 33 (<em>Extensions in the Elduque–Labra sequence</em>; FORM-20857) from I. Kaygorodov, C. Martín González, and A. Viruel, <em>Evolution algebras: a survey of results and a list of open problems</em> (arXiv:2610.22248, 2026). It asks to characterize perfect evolution <em>k</em>-algebras for which 1 → <strong>D</strong>(<em>k</em>) → Aut(<em>A</em>) → ρ(Aut(<em>A</em>)) → 1 splits, and to determine which extensions of a permutation group by ∏ μ(2^<em>h</em>ⱼ − 1, <em>k</em>) occur.</p><p>Both parts are resolved over arbitrary fields. Splitting over a permutation action <em>H</em> → Perm(<em>V</em>) holds iff there is a 1-cocycle λ : <em>H</em> → (<em>k</em>×)^<em>V</em> satisfying λ(σ, <em>i</em>)² Ω(σ(<em>i</em>), σ(<em>j</em>)) = λ(σ, <em>j</em>) Ω(<em>i</em>, <em>j</em>); for free actions this holds iff a diagonal rescaling makes Ω strictly <em>H</em>-invariant, and on our universal family iff the defining 2-cocycle is a 2-coboundary. For occurring extensions, conjugation on any weakly connected balance-<em>h</em> component must factor through the Frobenius subgroup ⟨2⟩ ≤ (ℤ/(2^<em>h</em> − 1)ℤ)×—ruling out 1 → μ₇(<em>k</em>) → <em>D</em>₇ → ℤ₂ → 1 whenever <em>k</em> has a primitive 7th root of unity—while direct sums of isomorphic indecomposable summands force full wreath products. Conversely, an explicit universal family <em>A</em>(<em>H</em>, <em>h</em>, α, <em>c</em>) of dimension (<em>d</em> + 2)|<em>H</em>|<em>h</em> realizes every Frobenius-action extension of every finite group <em>H</em> and normalized 2-cocycle <em>c</em>.</p><p>All 12 main theorems are formally verified in <code>Question33.lean</code> (3,683 lines), a standalone zero-import <code>Init</code>-only Lean 4 (v4.36.0) file using only standard axioms (<code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>), with an independent Python verifier (<code>verify_all.py</code>). Repository: https://github.com/sntntHb/elduque-labra-extensions-q33-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "evolution algebras",
+    "Elduque-Labra sequence",
+    "group extensions",
+    "group cohomology",
+    "automorphism groups",
+    "non-associative algebras"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2610.22248",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}

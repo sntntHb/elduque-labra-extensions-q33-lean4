@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Formal Resolution of Question 33 (arXiv:2610.22248): Extensions and Splittings in the Elduque–Labra Sequence for Perfect Evolution Algebras"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/elduque-labra-extensions-q33-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-23"
+doi: "10.5281/zenodo.25542641"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25542641"
+    description: "Zenodo archive for v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25542640"
+    description: "Zenodo concept DOI (all versions)"

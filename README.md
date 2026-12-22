@@ -1,6 +1,6 @@
 # Extensions and Splittings in the Elduque–Labra Sequence (Question 33, `arXiv:2610.22248`, Lean 4)
 
-[![Lean 4](https://img.shields.io/badge/Lean-v4.36.0-blue.svg)](https://lean-lang.org/)
+[![Lean 4](https://img.shields.io/badge/Lean-v4.36.0-blue.svg)](https://lean-lang.org/) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25542641.svg)](https://doi.org/10.5281/zenodo.25542641)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Init--only-brightgreen.svg)](Question33.lean)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![unsolved-science PR #4989](https://img.shields.io/badge/unsolved--science-PR%20%234989-purple.svg)](https://github.com/Okidoki9903/unsolved-science/pull/4989)
@@ -58,3 +58,9 @@ Let $A$ be a finite-dimensional perfect evolution algebra over an arbitrary fiel
 lean Question33.lean
 python3 verify_all.py
 ```
+
+## Citation
+
+- **Version DOI (`v1.0.0`):** [10.5281/zenodo.25542641](https://doi.org/10.5281/zenodo.25542641)
+- **Concept DOI (all versions):** [10.5281/zenodo.25542640](https://doi.org/10.5281/zenodo.25542640)
+- **Zenodo Record:** https://zenodo.org/record/25542641
